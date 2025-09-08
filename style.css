@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff7ed;
+    color: #333;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Navigasi */
+.box1 {
+    background: #F97316;
+    height: 60px;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.box1 h2 img {
+    height: 40px;
+}
+
+.box1 nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.box1 nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.box1 nav ul li a:hover {
+    color: #FFD700;
+}
+
+/* Hero */
+.box2 {
+    background: linear-gradient(135deg, #FDBA74, #FB923C);
+    flex-direction: column;
+    font-size: 24px;
+    color: #7C2D12;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.box2 h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+/* Konten Utama */
+.box3 {
+    background: #FFD8A8;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #7C2D12;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+}
+
+.box3 h2 {
+    margin-bottom: 15px;
+}
+
+/* Flexbox Section */
+.box4 {
+    background: #E9D5FF;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.item {
+    width: 120px;
+    height: 120px;
+    background: #FB923C;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.item:hover {
+    transform: scale(1.1);
+    background: #EA580C;
+}
+
+/* Footer */
+footer {
+    background: #F97316;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+footer p {
+    margin: 5px 0;
+}
